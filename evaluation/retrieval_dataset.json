@@ -1,0 +1,62 @@
+[
+    {
+        "id": "Q001",
+        "question": "What is the sickness absence policy?",
+        "expected_sources": ["sickness_absence.pdf"]
+    },
+    {
+        "id": "Q002",
+        "question": "How should an employee report sickness absence?",
+        "expected_sources": ["sickness_absence.pdf"]
+    },
+    {
+        "id": "Q003",
+        "question": "How can an employee raise a formal grievance?",
+        "expected_sources": ["grievance.pdf"]
+    },
+    {
+        "id": "Q004",
+        "question": "How can I appeal a grievance decision?",
+        "expected_sources": ["grievance.pdf"]
+    },
+    {
+        "id": "Q005",
+        "question": "What happens during a disciplinary hearing?",
+        "expected_sources": ["disciplinary.pdf"]
+    },
+    {
+        "id": "Q006",
+        "question": "What is the process for appealing a disciplinary decision?",
+        "expected_sources": ["disciplinary.pdf"]
+    },
+    {
+        "id": "Q007",
+        "question": "How does the employee probation review process work?",
+        "expected_sources": ["probation.pdf"]
+    },
+    {
+        "id": "Q008",
+        "question": "Can an employee's probation period be extended?",
+        "expected_sources": ["probation.pdf"]
+    },
+    {
+        "id": "Q009",
+        "question": "How can employees report suspected wrongdoing?",
+        "expected_sources": ["whistleblowing.pdf"]
+    },
+    {
+        "id": "Q010",
+        "question": "How do I report a safeguarding concern?",
+        "expected_sources": ["safeguarding.pdf"]
+    },
+    {
+        "id": "Q011",
+        "question": "How do I configure a Wi-Fi router?",
+        "expected_sources": []
+    },
+    {
+        "id": "Q012",
+        "question": "What is the capital city of Germany?",
+        "expected_sources": []
+    }
+]
